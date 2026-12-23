@@ -1,19 +1,71 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>Simple Navigation Menu</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Navigation Menu</title>
+
+    <style>
+        /* BLOCK */
+        header {
+            display: block;
+            width: 100%;
+            height: 30px;
+            background-color: lightgray;
+            text-align: center;
+            padding: 10px 0;
+            border: 1px solid gray;
+        }
+
+        /* INLINE */
+        header span {
+            display: inline;
+            color: red;
+        }
+
+        /* INLINE-BLOCK */
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0;
+        }
+
+        .inline-block-menu li {
+            display: inline-block;
+            margin-right: 5px;
+        }
+
+        .inline-block-menu a {
+            display: inline-block;
+            padding: 5px;
+            background-color: lightblue;
+            text-decoration: none;
+        }
+
+        /* FLOAT */
+        .float-menu li {
+            float: left;
+            margin-right: 5px;
+        }
+
+        .float-menu a {
+            display: block;
+            padding: 5px;
+            background-color: lightgreen;
+            text-decoration: none;
+        }
+
+        /* CLEAR */
+        .clear {
+            clear: both;
+        }
+    </style>
 </head>
+
 <body>
 
-    <!-- Block Example -->
     <header>
         My <span>Website</span> Navigation
     </header>
 
-    <!-- Inline-block Example -->
     <nav class="inline-block-menu">
         <ul>
             <li><a href="#">Home</a></li>
@@ -23,7 +75,6 @@
         </ul>
     </nav>
 
-    <!-- Float + Clear Example -->
     <nav class="float-menu">
         <ul>
             <li><a href="#">Dashboard</a></li>
@@ -38,7 +89,6 @@
            <p align="center">Prashant Tripathi<br>
             2026B01010073
         </h4></footer>
-    
 
 </body>
 </html>
